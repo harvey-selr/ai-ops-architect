@@ -2,10 +2,10 @@
   "name": "ai-ops-architect",
   "version": "1.0.0",
   "description": "Guided AI-ops audit + build for non-technical business owners. Pairs /n8n + /managed-agents-setup behind a single intake → opportunity map → 1-3 builds flow.",
-  "author": "luke-selrai",
+  "author": "lukeselr",
   "repository": {
     "type": "git",
-    "url": "https://github.com/luke-selrai/ai-ops-architect.git",
+    "url": "https://github.com/lukeselr/ai-ops-architect.git",
     "private": true
   },
   "license": "UNLICENSED",

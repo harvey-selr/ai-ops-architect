@@ -1,6 +1,6 @@
 # Installing ai-ops-architect
 
-> Private skill. Requires GitHub auth on the `luke-selrai` org or invitation.
+> Public skill. Free to clone. Pairs with `/managed-agents-setup` and `/n8n`.
 
 ## What you get
 
@@ -22,7 +22,7 @@
 
 ```bash
 # Clone (private repo — gh handles auth)
-gh repo clone luke-selrai/ai-ops-architect ~/.claude/skills/ai-ops-architect
+gh repo clone lukeselr/ai-ops-architect ~/.claude/skills/ai-ops-architect
 
 # Make scripts executable
 chmod +x ~/.claude/skills/ai-ops-architect/scripts/*.sh
