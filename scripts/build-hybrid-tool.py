@@ -14,9 +14,14 @@ Usage:
     build-hybrid-tool.py \
         --name qualify_lead \
         --description "Score an inbound lead as hot, warm, or cold" \
-        --webhook-url https://selrai.app.n8n.cloud/webhook/qualify-lead \
+        --webhook-url https://<your-n8n-instance>.app.n8n.cloud/webhook/qualify-lead \
         --inputs email:string,company:string,message:string \
         --output-shape '{"tier":"string","confidence":"number"}'
+
+    NOTE: Before invoking this script, Claude should ask the user for their
+    n8n cloud subdomain (the bit before `.app.n8n.cloud`) and substitute it
+    into `--webhook-url`. The placeholder above must be replaced — Anthropic
+    will reject calls to a literal `<your-n8n-instance>` host.
 
 Multiple tools at once:
     build-hybrid-tool.py --bundle agent-tools.txt > tools.json

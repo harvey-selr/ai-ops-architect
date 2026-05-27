@@ -21,7 +21,7 @@
 ## Install
 
 ```bash
-# Clone (private repo — gh handles auth)
+# Clone the public repo
 gh repo clone lukeselr/ai-ops-architect ~/.claude/skills/ai-ops-architect
 
 # Make scripts executable

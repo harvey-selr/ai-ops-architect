@@ -111,7 +111,7 @@ The 8 answers produce `.state/audit-result.json`:
 ## Skip-to-default rules (Luke + future users with existing memory)
 
 `audit.sh` extracts these without asking when memory contains them:
-- `industry` → from `selrai-business-model.md` heading or known patterns
+- `industry` → from `business-model.md` heading or known patterns (the user's own business-model memory note, if they have one)
 - `tools` → from MEMORY.md "Tools Connected" section
 - `tech_comfort` → 5 if memory exists at all
 - Defaults the rest to "answer me" — so even Luke gets asked the pains + north-star, because those change.

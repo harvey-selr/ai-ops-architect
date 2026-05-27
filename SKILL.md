@@ -30,7 +30,7 @@ The skill walks Phase 0 → 7 in sequence, with confirmation between each.
 | 2 | Audit | `bash scripts/recommend.sh` → `.state/audit-output.md` |
 | 3 | Select | user picks 1-3 from top 5 opportunities |
 | 4 | Route | per selection, decision matrix picks runtime |
-| 5 | Build | delegates: workflow → `/n8n`, agent → `/managed-agents-setup`, **hybrid (agent + n8n tools) → both in sequence** (see `references/hybrid-pattern.md`) |
+| 5 | Build | delegates: workflow → `/n8n`, agent → `/managed-agents-setup`, **hybrid (agent + n8n tools) → both in sequence** (see `references/hybrid-pattern.md`). For any hybrid or direct-n8n-MCP path, ask the user for their n8n cloud subdomain (the bit before `.app.n8n.cloud`) before wiring webhook URLs — never hardcode someone else's instance. |
 | 6 | Connect | Tier 1 (Claude Desktop) → Tier 2 (Rube) → Tier 3 (direct MCP) → Tier 4 (manual) |
 | 7 | Handoff | one-page summary + URLs + cost guardrails |
 

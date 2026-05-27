@@ -6,7 +6,7 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/lukeselr/ai-ops-architect.git",
-    "private": true
+    "private": false
   },
   "license": "UNLICENSED",
   "keywords": [
@@ -92,9 +92,5 @@
     "hospitality",
     "creators",
     "cross"
-  ],
-  "publishing": {
-    "current": "private",
-    "workshop_release_gate": "quality-bar must pass before mirror to workshop org"
-  }
+  ]
 }

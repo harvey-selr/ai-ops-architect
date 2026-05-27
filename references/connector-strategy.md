@@ -37,7 +37,7 @@ For services not in Tier 1, default to **Rube** (`https://rube.app/mcp`). User d
 ## Tier 3 — Direct MCP server
 
 For services Rube doesn't cover or where we need first-party tools:
-- **n8n itself** (`https://selrai.app.n8n.cloud/mcp` or the user's own n8n.cloud URL)
+- **n8n itself** (`https://<your-n8n-instance>.app.n8n.cloud/mcp` — ask the user for their n8n cloud subdomain, or have them paste their own n8n.cloud URL if self-hosted)
 - **GHL / LeadConnector** (`mcp__ghl-community__*` and `mcp__ghl-official__*` — official requires per-location PIT token)
 - **ManyChat** (`mcp__manychat__*` — needs page-scoped API token)
 - **Meta Ads / LinkedIn Ads / Google Ads** (per-platform MCPs with first-party APIs)

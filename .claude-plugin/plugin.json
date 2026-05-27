@@ -4,7 +4,7 @@
   "description": "Guided AI-ops audit + build for non-technical business owners. Pairs /n8n + /managed-agents-setup behind a single intake → opportunity map → 1-3 builds flow.",
   "author": {
     "name": "lukeselr",
-    "email": "luke@selrgroup.com.au"
+    "email": "workshop@selrai.com.au"
   },
   "homepage": "https://github.com/lukeselr/ai-ops-architect",
   "repository": "https://github.com/lukeselr/ai-ops-architect.git",
@@ -31,10 +31,6 @@
     "phases": [
       "0-preflight", "1-intake", "2-audit", "3-select",
       "4-route", "5-build", "6-connect", "7-handoff"
-    ],
-    "publishing": {
-      "current": "private",
-      "workshop_release_gate": "quality-bar must pass before mirror to workshop org"
-    }
+    ]
   }
 }
